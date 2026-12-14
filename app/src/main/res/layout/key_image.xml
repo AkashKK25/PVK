@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Template for icon keys created in code (QWERTY / symbols pages). -->
+<ImageButton xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_key"
+    android:minWidth="0dp"
+    android:minHeight="0dp"
+    android:padding="10dp"
+    android:scaleType="fitCenter" />

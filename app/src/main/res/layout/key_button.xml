@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Template for keys created in code (QWERTY / symbols pages): same look as the voice-page keys. -->
+<Button xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_key"
+    android:includeFontPadding="false"
+    android:minWidth="0dp"
+    android:minHeight="0dp"
+    android:padding="0dp"
+    android:singleLine="true"
+    android:textAllCaps="false"
+    android:textColor="@color/kb_text_primary"
+    android:textSize="18sp" />
